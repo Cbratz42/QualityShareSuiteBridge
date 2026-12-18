@@ -1,6 +1,6 @@
 {
   "name": "QualityShareSuiteBridge",
-  "version_number": "0.1.0",
+  "version_number": "0.1.1",
   "website_url": "https://github.com/Cbratz42/QualityShareSuiteBridge",
   "description": "Makes ItemQualities quality items and printers work correctly with ShareSuite, and announces blocked quality items in chat.",
   "dependencies": [
