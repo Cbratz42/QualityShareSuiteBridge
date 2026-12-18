@@ -32,7 +32,7 @@ namespace QualityShareSuiteBridge
     {
         public const string PluginGuid = "com.camdenbratz.qualitysharesuitebridge";
         public const string PluginName = "Quality ShareSuite Bridge";
-        public const string PluginVersion = "0.1.0";
+        public const string PluginVersion = "0.1.1";
 
         const string ShareSuiteGuid = "com.funkfrog_sipondo.sharesuite";
         const string QualityGuid = "com.Gorakh.ItemQualities";
