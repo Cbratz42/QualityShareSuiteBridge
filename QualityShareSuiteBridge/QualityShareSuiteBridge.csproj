@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>QualityShareSuiteBridge</AssemblyName>
+    <RootNamespace>QualityShareSuiteBridge</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <DebugType>none</DebugType>
+    <NoWarn>CS0436;CS1701;CS1702;NU1701</NoWarn>
+  </PropertyGroup>
+
+  <!-- All game/mod DLLs are read from ./libs (not committed, see README) -->
+  <ItemGroup>
+    <Reference Include="libs\*.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>

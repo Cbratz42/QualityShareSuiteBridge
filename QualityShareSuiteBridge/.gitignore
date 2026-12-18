@@ -1,0 +1,13 @@
+# Build output
+bin/
+obj/
+*.user
+.vs/
+.idea/
+
+# Game / mod DLLs are copyrighted, never commit them
+libs/*.dll
+
+# Packaged releases
+*.zip
+thunderstore/*.dll

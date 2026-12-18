@@ -1,0 +1,11 @@
+{
+  "name": "QualityShareSuiteBridge",
+  "version_number": "0.1.0",
+  "website_url": "",
+  "description": "Makes ItemQualities quality items and printers work correctly with ShareSuite, and announces blocked quality items in chat.",
+  "dependencies": [
+    "bbepis-BepInExPack-5.4.2117",
+    "Goorakh-Quality-0.8.8",
+    "FunkFrog-and-Sipondo-ShareSuite-2.12.0"
+  ]
+}
