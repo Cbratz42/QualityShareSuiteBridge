@@ -1,6 +1,7 @@
 # Quality ShareSuite Bridge
 
 A Risk of Rain 2 BepInEx plugin that makes **ItemQualities** (Goorakh's Quality mod) and **ShareSuite** work together.
+[![Thunderstore](https://img.shields.io/badge/Thunderstore-Download-blue)](https://thunderstore.io/c/riskofrain2/p/YourTeamName/QualityShareSuiteBridge/)
 
 ## What it fixes
 - **Quality items are always shared.** Quality items are now shared only if their base item would be shared (respects the ShareSuite blacklist).
